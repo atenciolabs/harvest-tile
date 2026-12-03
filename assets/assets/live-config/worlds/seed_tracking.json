@@ -1,0 +1,565 @@
+{
+  "lastUpdated": "2026-11-30",
+  "usedSeeds": {
+    "all": [
+      "HT-2x3x1-M3-M-1777659001000000",
+      "HT-H-escama-1795650205005000-G2",
+      "HT-H-letra_a_estranho-1795650200012000-G2",
+      "HT-SP_cachorro-7x8x3-M3-E-1798200011003000-G2",
+      "HT-SP_cachorro-7x8x5-M3-E-1800070023169000-G2",
+      "HT-SP_coelho-7x8x3-M3-E-1795650400773000-G2",
+      "HT-SP_coelho-7x8x3-M3-E-1798200006001000-G2",
+      "HT-SP_coelho-7x8x3-M3-E-1798300016002000-G2",
+      "HT-SP_gato-6x8x4-M3-E-1800070015148000-G2",
+      "HT-SP_gato-7x8x3-M3-E-1795650216013000-G2",
+      "HT-SP_girassol-7x8x3-M3-E-1795850206005000-G2",
+      "HT-SP_matriosca-7x9x3-M3-E-1798400000001000-G2",
+      "HT-SP_matriosca-7x9x3-M3-E-1799500000004000-G2",
+      "HT-SP_matriosca-7x9x7-M3-E-1800070020163000-G2",
+      "HT-SP_pinguim-6x9x3-M3-E-1795650211002000-G2",
+      "HT-SP_pintinho-7x8x3-M3-E-1795650206004000-G2",
+      "HT-SP_pintinho-7x8x3-M3-E-1795650400739000-G2",
+      "HT-SP_pintinho-7x8x3-M3-E-1795850211001000-G2",
+      "HT-SP_pintinho-7x8x3-M3-E-1798200016001000-G2",
+      "HT-SP_ursinho-7x8x3-M3-E-1795650400713000-G2",
+      "HT-SP_ursinho-7x8x3-M3-E-1795850216003000-G2",
+      "HT-SP_ursinho-7x8x3-M3-E-1798300011002000-G2",
+      "HT-S_abacaxi-9x9x4-M3-H-1798400033229000-G2",
+      "HT-S_abacaxi-9x9x4-M3-H-1799700000225000-G2",
+      "HT-S_abacaxi-9x9x4-M3-M-1798200019008000-G2",
+      "HT-S_aguaviva-7x9x3-M3-M-1798300001014000-G2",
+      "HT-S_aguaviva-7x9x3-M3-M-1800010000020000-G2",
+      "HT-S_aguaviva-7x9x3-M3-M-1800040000024000-G2",
+      "HT-S_aguaviva-7x9x4-M3-M-1800040000140000-G2",
+      "HT-S_ampulheta-10x10x4-M3-H-1795650220001000-G2",
+      "HT-S_ampulheta-8x9x5-M3-H-1795650215001000-G2",
+      "HT-S_ampulheta-8x9x5-M3-H-1798400040238000-G2",
+      "HT-S_arvore-7x8x3-M3-M-1799700000015000-G2",
+      "HT-S_arvore-7x8x3-M3-M-1800020000001000-G2",
+      "HT-S_arvore-7x8x4-M3-H-1798400053312000-G2",
+      "HT-S_arvore-7x8x4-M3-H-1799720000020000-G2",
+      "HT-S_bala-7x8x4-M3-H-1800070014141000-G2",
+      "HT-S_balao-8x8x3-M3-E-1796150206001000-G2",
+      "HT-S_balao-9x9x3-M3-M-1800010000025000-G2",
+      "HT-S_borboleta-6x8x4-M3-H-1798400075388000-G2",
+      "HT-S_borboleta-7x8x4-M3-H-1799310000007000-G2",
+      "HT-S_cachorro-7x8x4-M3-H-1799310000001000-G2",
+      "HT-S_casa-6x8x3-M3-M-1797112028180000-G2",
+      "HT-S_casa-7x8x3-M3-M-1798200001005000-G2",
+      "HT-S_casa-7x8x3-M3-M-1800060000011000-G2",
+      "HT-S_caveira-8x9x6-M3-H-1797600001007000-G2",
+      "HT-S_cereja-7x7x3-M3-M-1796150201007000-G2",
+      "HT-S_cereja-7x8x3-M3-E-1796150211001000-G2",
+      "HT-S_cereja-9x9x4-M3-H-1799510000009000-G2",
+      "HT-S_chocolate-9x9x5-M3-H-1797500000004000-G2",
+      "HT-S_circulo-7x7x3-M3-M-1796250200011000-G2",
+      "HT-S_cobra-9x9x5-M3-H-1797600001006000-G2",
+      "HT-S_coelho-8x8x3-M3-M-1799050000103000-G2",
+      "HT-S_cogumelo-7x8x3-M3-M-1798100001013000-G2",
+      "HT-S_cogumelo-7x8x3-M3-M-1800070000016000-G2",
+      "HT-S_coracao-5x6x3-M3-E-1795650208002000-G2",
+      "HT-S_coroa-6x8x3-M3-H-1795650200306000-G2",
+      "HT-S_coroa-7x8x3-M3-H-1795650205081000-G2",
+      "HT-S_coroa-7x8x5-M3-H-1798400057323000-G2",
+      "HT-S_coruja-5x8x4-M3-M-1800070002100000-G2",
+      "HT-S_coruja-6x8x3-M3-M-1799400000011000-G2",
+      "HT-S_coruja-6x8x3-M3-M-1800070000004000-G2",
+      "HT-S_cupcake-8x10x6-M3-H-1797500000005000-G2",
+      "HT-S_diamante-7x8x3-M3-M-1798100017005000-G2",
+      "HT-S_diamante-7x8x3-M3-M-1799800000001000-G2",
+      "HT-S_diamante-7x8x4-M3-H-1799400000021000-G2",
+      "HT-S_diamante-7x8x4-M3-M-1795650217016000-G2",
+      "HT-S_diamante-7x8x5-M3-E-1795650400827000-G2",
+      "HT-S_estrela-7x7x3-M3-M-1799100000019000-G2",
+      "HT-S_estrela-9x9x3-M3-M-1800060000010000-G2",
+      "HT-S_fantasma-7x11x4-M3-H-1795650200301000-G2",
+      "HT-S_fogo-8x9x5-M3-H-1800070010136000-G2",
+      "HT-S_girassol-3x4x3-M3-M-1797112001012000-G2",
+      "HT-S_girassol-6x8x4-M3-M-1799070000006000-G2",
+      "HT-S_girassol-7x8x3-M3-M-1800060000013000-G2",
+      "HT-S_jarro-7x9x4-M3-H-1799400000009000-G2",
+      "HT-S_jarro-7x9x4-M3-H-1799500000003000-G2",
+      "HT-S_jarro-7x9x4-M3-M-1800030000034000-G2",
+      "HT-S_jarro-7x9x4-M3-M-1800040000028000-G2",
+      "HT-S_laco-7x8x3-M3-M-1799600000013000-G2",
+      "HT-S_laco-7x8x3-M3-M-1800030000035000-G2",
+      "HT-S_laco-7x8x3-M3-M-1800070000018000-G2",
+      "HT-S_laco-7x8x4-M3-H-1799310000016000-G2",
+      "HT-S_laco-7x8x4-M3-H-1799620000003000-G2",
+      "HT-S_laco-8x9x4-M3-M-1796150219016000-G2",
+      "HT-S_leao-9x9x6-M3-H-1797600000002000-G2",
+      "HT-S_liberdade-5x9x4-M3-M-1800070003103000-G2",
+      "HT-S_losango-7x8x4-M3-H-1795650210001000-G2",
+      "HT-S_lula-7x8x4-M3-H-1800070005109000-G2",
+      "HT-S_lula-7x9x3-M3-M-1799500000011000-G2",
+      "HT-S_lula-7x9x4-M3-H-1799510000005000-G2",
+      "HT-S_maca-7x8x3-M3-M-1799700000190000-G2",
+      "HT-S_maca-7x8x4-M3-H-1799610000002000-G2",
+      "HT-S_maca-7x8x4-M3-H-1799720000008000-G2",
+      "HT-S_moai-5x8x5-M3-M-1800070026201000-G2",
+      "HT-S_moai-6x8x3-M3-M-1800030000014000-G2",
+      "HT-S_moai-6x8x4-M3-H-1799310000013000-G2",
+      "HT-S_moai-6x8x4-M3-H-1799500000059000-G2",
+      "HT-S_moai-6x8x4-M3-H-1799800000004000-G2",
+      "HT-S_moai-6x8x5-M3-H-1799800000036000-G2",
+      "HT-S_moai-7x9x3-M3-M-1796050217016000-G2",
+      "HT-S_moai-7x9x4-M3-H-1799420000002000-G2",
+      "HT-S_morango-8x9x3-M3-M-1800050000008000-G2",
+      "HT-S_morango-8x9x4-M3-H-1799620000017000-G2",
+      "HT-S_ogro-9x9x6-M3-H-1795650200001000-G2",
+      "HT-S_panda-7x8x6-M3-H-1795650220001000-G2",
+      "HT-S_pinguim-5x8x4-M3-H-1800070017156000-G2",
+      "HT-S_pinheiro-7x9x4-M3-M-1800070000066000-G2",
+      "HT-S_pirulito-7x8x3-M3-H-1795650200020000-G2",
+      "HT-S_polvo-4x11x6-M3-M-1800070001070000-G2",
+      "HT-S_polvo-6x8x7-M3-M-1800070006110000-G2",
+      "HT-S_polvo-7x8x5-M3-H-1798300020001000-G2",
+      "HT-S_raposa-7x8x3-M3-M-1799300000005000-G2",
+      "HT-S_raposa-7x8x3-M3-M-1800060000023000-G2",
+      "HT-S_robo-7x8x3-M3-M-1795650201032000-G2",
+      "HT-S_robo-7x8x3-M3-M-1799400000007000-G2",
+      "HT-S_robo-7x8x3-M3-M-1800020000016000-G2",
+      "HT-S_robo-8x8x3-M3-M-1799600000022000-G2",
+      "HT-S_rosquinha-6x6x4-M3-H-1799020000058000-G2",
+      "HT-S_rosquinha-9x9x3-M3-M-1798200017002000-G2",
+      "HT-S_rosquinha-9x9x3-M3-M-1799600000005000-G2",
+      "HT-S_sapo-7x7x3-M3-M-1799300000017000-G2",
+      "HT-S_sapo-7x7x3-M3-M-1799700000187000-G2",
+      "HT-S_sapo-7x7x3-M3-M-1800040000001000-G2",
+      "HT-S_sino-7x8x3-M3-M-1798200012006000-G2",
+      "HT-S_sino-7x8x3-M3-M-1799800000006000-G2",
+      "HT-S_sino-7x8x3-M3-M-1800020000007000-G2",
+      "HT-S_sino-7x8x3-M3-M-1800030000011000-G2",
+      "HT-S_sino-7x8x4-M3-H-1799820000001000-G2",
+      "HT-S_sol-7x8x4-M3-M-1799700000182000-G2",
+      "HT-S_sorvete-7x9x3-M3-M-1800050000003000-G2",
+      "HT-S_sorvete-8x10x3-M3-M-1800050000007000-G2",
+      "HT-S_sorvete-8x10x4-M3-M-1800050000022000-G2",
+      "HT-S_tartaruga-8x8x4-M3-E-1797112013030000-G2",
+      "HT-S_tartaruga-9x9x3-M3-M-1798300002001000-G2",
+      "HT-S_tartaruga-9x9x3-M3-M-1799500000060000-G2",
+      "HT-S_torre-6x10x4-M3-H-1798300010001000-G2",
+      "HT-S_torre-8x9x6-M3-H-1799400000027000-G2",
+      "HT-S_trevo-3x3x2-M3-M-1797112006017000-G2",
+      "HT-S_trevo-7x8x3-M3-M-1800010000006000-G2",
+      "HT-S_trevo-7x8x3-M3-M-1800020000009000-G2",
+      "HT-S_trevo-7x8x4-M3-H-1799700000193000-G2",
+      "HT-S_trofeu-7x8x5-M3-H-1795650210001000-G2",
+      "HT-S_trofeu-8x8x5-M3-H-1799300000028000-G2",
+      "HT-S_trofeu-8x8x5-M3-H-1799400000022000-G2",
+      "HT-S_urso-8x8x5-M3-H-1799500000065000-G2",
+      "HT-S_uva-7x8x3-M3-M-1799300000021000-G2",
+      "HT-S_uva-7x8x4-M3-H-1799820000014000-G2",
+      "HT-S_uva-7x8x4-M3-M-1799800000022000-G2",
+      "HT-S_uva-8x8x3-M3-M-1799600000016000-G2"
+    ],
+    "byFamily": {
+      "g1": [
+        "HT-2x3x1-M3-M-1777659001000000"
+      ],
+      "g2Rect": [],
+      "g2Template": [
+        "HT-H-escama-1795650205005000-G2",
+        "HT-H-letra_a_estranho-1795650200012000-G2"
+      ],
+      "g2Shape": [
+        "HT-SP_cachorro-7x8x3-M3-E-1798200011003000-G2",
+        "HT-SP_cachorro-7x8x5-M3-E-1800070023169000-G2",
+        "HT-SP_coelho-7x8x3-M3-E-1795650400773000-G2",
+        "HT-SP_coelho-7x8x3-M3-E-1798200006001000-G2",
+        "HT-SP_coelho-7x8x3-M3-E-1798300016002000-G2",
+        "HT-SP_gato-6x8x4-M3-E-1800070015148000-G2",
+        "HT-SP_gato-7x8x3-M3-E-1795650216013000-G2",
+        "HT-SP_girassol-7x8x3-M3-E-1795850206005000-G2",
+        "HT-SP_matriosca-7x9x3-M3-E-1798400000001000-G2",
+        "HT-SP_matriosca-7x9x3-M3-E-1799500000004000-G2",
+        "HT-SP_matriosca-7x9x7-M3-E-1800070020163000-G2",
+        "HT-SP_pinguim-6x9x3-M3-E-1795650211002000-G2",
+        "HT-SP_pintinho-7x8x3-M3-E-1795650206004000-G2",
+        "HT-SP_pintinho-7x8x3-M3-E-1795650400739000-G2",
+        "HT-SP_pintinho-7x8x3-M3-E-1795850211001000-G2",
+        "HT-SP_pintinho-7x8x3-M3-E-1798200016001000-G2",
+        "HT-SP_ursinho-7x8x3-M3-E-1795650400713000-G2",
+        "HT-SP_ursinho-7x8x3-M3-E-1795850216003000-G2",
+        "HT-SP_ursinho-7x8x3-M3-E-1798300011002000-G2",
+        "HT-S_abacaxi-9x9x4-M3-H-1798400033229000-G2",
+        "HT-S_abacaxi-9x9x4-M3-H-1799700000225000-G2",
+        "HT-S_abacaxi-9x9x4-M3-M-1798200019008000-G2",
+        "HT-S_aguaviva-7x9x3-M3-M-1798300001014000-G2",
+        "HT-S_aguaviva-7x9x3-M3-M-1800010000020000-G2",
+        "HT-S_aguaviva-7x9x3-M3-M-1800040000024000-G2",
+        "HT-S_aguaviva-7x9x4-M3-M-1800040000140000-G2",
+        "HT-S_ampulheta-10x10x4-M3-H-1795650220001000-G2",
+        "HT-S_ampulheta-8x9x5-M3-H-1795650215001000-G2",
+        "HT-S_ampulheta-8x9x5-M3-H-1798400040238000-G2",
+        "HT-S_arvore-7x8x3-M3-M-1799700000015000-G2",
+        "HT-S_arvore-7x8x3-M3-M-1800020000001000-G2",
+        "HT-S_arvore-7x8x4-M3-H-1798400053312000-G2",
+        "HT-S_arvore-7x8x4-M3-H-1799720000020000-G2",
+        "HT-S_bala-7x8x4-M3-H-1800070014141000-G2",
+        "HT-S_balao-8x8x3-M3-E-1796150206001000-G2",
+        "HT-S_balao-9x9x3-M3-M-1800010000025000-G2",
+        "HT-S_borboleta-6x8x4-M3-H-1798400075388000-G2",
+        "HT-S_borboleta-7x8x4-M3-H-1799310000007000-G2",
+        "HT-S_cachorro-7x8x4-M3-H-1799310000001000-G2",
+        "HT-S_casa-6x8x3-M3-M-1797112028180000-G2",
+        "HT-S_casa-7x8x3-M3-M-1798200001005000-G2",
+        "HT-S_casa-7x8x3-M3-M-1800060000011000-G2",
+        "HT-S_caveira-8x9x6-M3-H-1797600001007000-G2",
+        "HT-S_cereja-7x7x3-M3-M-1796150201007000-G2",
+        "HT-S_cereja-7x8x3-M3-E-1796150211001000-G2",
+        "HT-S_cereja-9x9x4-M3-H-1799510000009000-G2",
+        "HT-S_chocolate-9x9x5-M3-H-1797500000004000-G2",
+        "HT-S_circulo-7x7x3-M3-M-1796250200011000-G2",
+        "HT-S_cobra-9x9x5-M3-H-1797600001006000-G2",
+        "HT-S_coelho-8x8x3-M3-M-1799050000103000-G2",
+        "HT-S_cogumelo-7x8x3-M3-M-1798100001013000-G2",
+        "HT-S_cogumelo-7x8x3-M3-M-1800070000016000-G2",
+        "HT-S_coracao-5x6x3-M3-E-1795650208002000-G2",
+        "HT-S_coroa-6x8x3-M3-H-1795650200306000-G2",
+        "HT-S_coroa-7x8x3-M3-H-1795650205081000-G2",
+        "HT-S_coroa-7x8x5-M3-H-1798400057323000-G2",
+        "HT-S_coruja-5x8x4-M3-M-1800070002100000-G2",
+        "HT-S_coruja-6x8x3-M3-M-1799400000011000-G2",
+        "HT-S_coruja-6x8x3-M3-M-1800070000004000-G2",
+        "HT-S_cupcake-8x10x6-M3-H-1797500000005000-G2",
+        "HT-S_diamante-7x8x3-M3-M-1798100017005000-G2",
+        "HT-S_diamante-7x8x3-M3-M-1799800000001000-G2",
+        "HT-S_diamante-7x8x4-M3-H-1799400000021000-G2",
+        "HT-S_diamante-7x8x4-M3-M-1795650217016000-G2",
+        "HT-S_diamante-7x8x5-M3-E-1795650400827000-G2",
+        "HT-S_estrela-7x7x3-M3-M-1799100000019000-G2",
+        "HT-S_estrela-9x9x3-M3-M-1800060000010000-G2",
+        "HT-S_fantasma-7x11x4-M3-H-1795650200301000-G2",
+        "HT-S_fogo-8x9x5-M3-H-1800070010136000-G2",
+        "HT-S_girassol-3x4x3-M3-M-1797112001012000-G2",
+        "HT-S_girassol-6x8x4-M3-M-1799070000006000-G2",
+        "HT-S_girassol-7x8x3-M3-M-1800060000013000-G2",
+        "HT-S_jarro-7x9x4-M3-H-1799400000009000-G2",
+        "HT-S_jarro-7x9x4-M3-H-1799500000003000-G2",
+        "HT-S_jarro-7x9x4-M3-M-1800030000034000-G2",
+        "HT-S_jarro-7x9x4-M3-M-1800040000028000-G2",
+        "HT-S_laco-7x8x3-M3-M-1799600000013000-G2",
+        "HT-S_laco-7x8x3-M3-M-1800030000035000-G2",
+        "HT-S_laco-7x8x3-M3-M-1800070000018000-G2",
+        "HT-S_laco-7x8x4-M3-H-1799310000016000-G2",
+        "HT-S_laco-7x8x4-M3-H-1799620000003000-G2",
+        "HT-S_laco-8x9x4-M3-M-1796150219016000-G2",
+        "HT-S_leao-9x9x6-M3-H-1797600000002000-G2",
+        "HT-S_liberdade-5x9x4-M3-M-1800070003103000-G2",
+        "HT-S_losango-7x8x4-M3-H-1795650210001000-G2",
+        "HT-S_lula-7x8x4-M3-H-1800070005109000-G2",
+        "HT-S_lula-7x9x3-M3-M-1799500000011000-G2",
+        "HT-S_lula-7x9x4-M3-H-1799510000005000-G2",
+        "HT-S_maca-7x8x3-M3-M-1799700000190000-G2",
+        "HT-S_maca-7x8x4-M3-H-1799610000002000-G2",
+        "HT-S_maca-7x8x4-M3-H-1799720000008000-G2",
+        "HT-S_moai-5x8x5-M3-M-1800070026201000-G2",
+        "HT-S_moai-6x8x3-M3-M-1800030000014000-G2",
+        "HT-S_moai-6x8x4-M3-H-1799310000013000-G2",
+        "HT-S_moai-6x8x4-M3-H-1799500000059000-G2",
+        "HT-S_moai-6x8x4-M3-H-1799800000004000-G2",
+        "HT-S_moai-6x8x5-M3-H-1799800000036000-G2",
+        "HT-S_moai-7x9x3-M3-M-1796050217016000-G2",
+        "HT-S_moai-7x9x4-M3-H-1799420000002000-G2",
+        "HT-S_morango-8x9x3-M3-M-1800050000008000-G2",
+        "HT-S_morango-8x9x4-M3-H-1799620000017000-G2",
+        "HT-S_ogro-9x9x6-M3-H-1795650200001000-G2",
+        "HT-S_panda-7x8x6-M3-H-1795650220001000-G2",
+        "HT-S_pinguim-5x8x4-M3-H-1800070017156000-G2",
+        "HT-S_pinheiro-7x9x4-M3-M-1800070000066000-G2",
+        "HT-S_pirulito-7x8x3-M3-H-1795650200020000-G2",
+        "HT-S_polvo-4x11x6-M3-M-1800070001070000-G2",
+        "HT-S_polvo-6x8x7-M3-M-1800070006110000-G2",
+        "HT-S_polvo-7x8x5-M3-H-1798300020001000-G2",
+        "HT-S_raposa-7x8x3-M3-M-1799300000005000-G2",
+        "HT-S_raposa-7x8x3-M3-M-1800060000023000-G2",
+        "HT-S_robo-7x8x3-M3-M-1795650201032000-G2",
+        "HT-S_robo-7x8x3-M3-M-1799400000007000-G2",
+        "HT-S_robo-7x8x3-M3-M-1800020000016000-G2",
+        "HT-S_robo-8x8x3-M3-M-1799600000022000-G2",
+        "HT-S_rosquinha-6x6x4-M3-H-1799020000058000-G2",
+        "HT-S_rosquinha-9x9x3-M3-M-1798200017002000-G2",
+        "HT-S_rosquinha-9x9x3-M3-M-1799600000005000-G2",
+        "HT-S_sapo-7x7x3-M3-M-1799300000017000-G2",
+        "HT-S_sapo-7x7x3-M3-M-1799700000187000-G2",
+        "HT-S_sapo-7x7x3-M3-M-1800040000001000-G2",
+        "HT-S_sino-7x8x3-M3-M-1798200012006000-G2",
+        "HT-S_sino-7x8x3-M3-M-1799800000006000-G2",
+        "HT-S_sino-7x8x3-M3-M-1800020000007000-G2",
+        "HT-S_sino-7x8x3-M3-M-1800030000011000-G2",
+        "HT-S_sino-7x8x4-M3-H-1799820000001000-G2",
+        "HT-S_sol-7x8x4-M3-M-1799700000182000-G2",
+        "HT-S_sorvete-7x9x3-M3-M-1800050000003000-G2",
+        "HT-S_sorvete-8x10x3-M3-M-1800050000007000-G2",
+        "HT-S_sorvete-8x10x4-M3-M-1800050000022000-G2",
+        "HT-S_tartaruga-8x8x4-M3-E-1797112013030000-G2",
+        "HT-S_tartaruga-9x9x3-M3-M-1798300002001000-G2",
+        "HT-S_tartaruga-9x9x3-M3-M-1799500000060000-G2",
+        "HT-S_torre-6x10x4-M3-H-1798300010001000-G2",
+        "HT-S_torre-8x9x6-M3-H-1799400000027000-G2",
+        "HT-S_trevo-3x3x2-M3-M-1797112006017000-G2",
+        "HT-S_trevo-7x8x3-M3-M-1800010000006000-G2",
+        "HT-S_trevo-7x8x3-M3-M-1800020000009000-G2",
+        "HT-S_trevo-7x8x4-M3-H-1799700000193000-G2",
+        "HT-S_trofeu-7x8x5-M3-H-1795650210001000-G2",
+        "HT-S_trofeu-8x8x5-M3-H-1799300000028000-G2",
+        "HT-S_trofeu-8x8x5-M3-H-1799400000022000-G2",
+        "HT-S_urso-8x8x5-M3-H-1799500000065000-G2",
+        "HT-S_uva-7x8x3-M3-M-1799300000021000-G2",
+        "HT-S_uva-7x8x4-M3-H-1799820000014000-G2",
+        "HT-S_uva-7x8x4-M3-M-1799800000022000-G2",
+        "HT-S_uva-8x8x3-M3-M-1799600000016000-G2"
+      ]
+    },
+    "templates": {
+      "girassol (forma)": [
+        "world_001",
+        "world_002",
+        "world_003",
+        "world_007"
+      ],
+      "trevo (forma)": [
+        "world_001",
+        "world_002",
+        "world_003",
+        "world_007"
+      ],
+      "coracao (forma)": [
+        "world_001"
+      ],
+      "tartaruga (forma)": [
+        "world_001",
+        "world_005"
+      ],
+      "coelho (forma)": [
+        "world_001",
+        "world_004",
+        "world_005",
+        "world_007"
+      ],
+      "estrela (forma)": [
+        "world_001",
+        "world_007"
+      ],
+      "casa (forma)": [
+        "world_001",
+        "world_004",
+        "world_007"
+      ],
+      "rosquinha (forma)": [
+        "world_001",
+        "world_004",
+        "world_006"
+      ],
+      "polvo (forma)": [
+        "world_001",
+        "world_002",
+        "world_005"
+      ],
+      "coruja (forma)": [
+        "world_002",
+        "world_004",
+        "world_008"
+      ],
+      "liberdade (forma)": [
+        "world_002"
+      ],
+      "lula (forma)": [
+        "world_002",
+        "world_005"
+      ],
+      "cachorro (forma)": [
+        "world_002",
+        "world_003",
+        "world_004"
+      ],
+      "moai (forma)": [
+        "world_002",
+        "world_003",
+        "world_004",
+        "world_005",
+        "world_008"
+      ],
+      "abacaxi (forma)": [
+        "world_002",
+        "world_004",
+        "world_007"
+      ],
+      "ampulheta (forma)": [
+        "world_002",
+        "world_003",
+        "world_008"
+      ],
+      "matriosca (forma)": [
+        "world_002",
+        "world_005",
+        "world_006"
+      ],
+      "pinguim (forma)": [
+        "world_002",
+        "world_008"
+      ],
+      "aguaviva (forma)": [
+        "world_002",
+        "world_005"
+      ],
+      "arvore (forma)": [
+        "world_002",
+        "world_003",
+        "world_007"
+      ],
+      "coroa (forma)": [
+        "world_002",
+        "world_004",
+        "world_008"
+      ],
+      "gato (forma)": [
+        "world_002",
+        "world_008"
+      ],
+      "bala (forma)": [
+        "world_002"
+      ],
+      "balao (forma)": [
+        "world_002",
+        "world_006"
+      ],
+      "borboleta (forma)": [
+        "world_002",
+        "world_003"
+      ],
+      "fogo (forma)": [
+        "world_002"
+      ],
+      "cogumelo (forma)": [
+        "world_003",
+        "world_008"
+      ],
+      "raposa (forma)": [
+        "world_003",
+        "world_007"
+      ],
+      "escama (template)": [
+        "world_003"
+      ],
+      "sapo (forma)": [
+        "world_003",
+        "world_005",
+        "world_007"
+      ],
+      "sino (forma)": [
+        "world_003",
+        "world_004",
+        "world_008"
+      ],
+      "losango (forma)": [
+        "world_003"
+      ],
+      "pintinho (forma)": [
+        "world_003",
+        "world_004",
+        "world_007",
+        "world_008"
+      ],
+      "uva (forma)": [
+        "world_003",
+        "world_006",
+        "world_008"
+      ],
+      "trofeu (forma)": [
+        "world_003",
+        "world_004",
+        "world_008"
+      ],
+      "ursinho (forma)": [
+        "world_003",
+        "world_005",
+        "world_007"
+      ],
+      "diamante (forma)": [
+        "world_003",
+        "world_004",
+        "world_007",
+        "world_008"
+      ],
+      "robo (forma)": [
+        "world_003",
+        "world_004",
+        "world_006",
+        "world_008"
+      ],
+      "laco (forma)": [
+        "world_003",
+        "world_004",
+        "world_006",
+        "world_008"
+      ],
+      "jarro (forma)": [
+        "world_004",
+        "world_005"
+      ],
+      "fantasma (forma)": [
+        "world_004"
+      ],
+      "torre (forma)": [
+        "world_004",
+        "world_005"
+      ],
+      "letra_a_estranho (template)": [
+        "world_005"
+      ],
+      "urso (forma)": [
+        "world_005"
+      ],
+      "cereja (forma)": [
+        "world_005",
+        "world_006"
+      ],
+      "sorvete (forma)": [
+        "world_006"
+      ],
+      "maca (forma)": [
+        "world_006",
+        "world_007"
+      ],
+      "pirulito (forma)": [
+        "world_006"
+      ],
+      "chocolate (forma)": [
+        "world_006"
+      ],
+      "morango (forma)": [
+        "world_006"
+      ],
+      "cupcake (forma)": [
+        "world_006"
+      ],
+      "ogro (forma)": [
+        "world_006"
+      ],
+      "circulo (forma)": [
+        "world_007"
+      ],
+      "sol (forma)": [
+        "world_007"
+      ],
+      "cobra (forma)": [
+        "world_007"
+      ],
+      "caveira (forma)": [
+        "world_007"
+      ],
+      "leao (forma)": [
+        "world_007"
+      ],
+      "pinheiro (forma)": [
+        "world_008"
+      ],
+      "panda (forma)": [
+        "world_008"
+      ]
+    }
+  },
+  "notes": "Todas as seeds usadas nos mundos ATIVOS do manifest, por família de formato. Dificuldade não é inferida do tamanho — medir com tool/seed_forge_test.dart. Atualize com: ./scripts/update-seed-tracking.sh"
+}
