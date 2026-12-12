@@ -1,0 +1,162 @@
+<!DOCTYPE html><html><head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/harvest-tile/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="Harvest Tile - A fun and challenging tile-matching game!">
+  <meta name="theme-color" content="#0196FD">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="Harvest Tile">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>Harvest Tile</title>
+  <link rel="manifest" href="manifest.json">
+  
+  
+  <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" name="viewport">
+  
+  <script>
+    // Só carrega o script do banner se NÃO estiver em localhost
+    if (location.hostname !== 'localhost') {
+      // COLE AQUI O SCRIPT DA MONETAG (MultiTag ou outro)
+      (function(s){s.dataset.zone='10512220',s.src='https://gizokraijaw.net/vignette.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))
+    }
+  </script>
+  
+  <style id="splash-screen-style">
+    html {
+      height: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100%;
+      overflow: hidden;
+      background:
+        radial-gradient(circle at 50% 18%, rgba(119, 218, 255, 0.95) 0%, rgba(1, 150, 253, 0.96) 42%, rgba(0, 113, 222, 1) 100%);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    #splash {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      box-sizing: border-box;
+      padding: 32px;
+    }
+
+    #splash .splash-card {
+      width: min(176px, 52vw);
+      aspect-ratio: 1;
+      overflow: hidden;
+      border-radius: 24px;
+      background: #0196FD;
+      box-shadow:
+        0 18px 42px rgba(0, 55, 118, 0.30),
+        0 4px 12px rgba(0, 55, 118, 0.18);
+    }
+
+    #splash .splash-card img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    #splash .loading-track {
+      width: min(176px, 52vw);
+      height: 5px;
+      overflow: hidden;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.34);
+      box-shadow: 0 1px 4px rgba(0, 55, 118, 0.16);
+    }
+
+    #splash .loading-bar {
+      width: 42%;
+      height: 100%;
+      border-radius: inherit;
+      background: rgba(255, 255, 255, 0.96);
+      animation: splash-loading 1.2s ease-in-out infinite;
+    }
+
+    @keyframes splash-loading {
+      0% {
+        transform: translateX(-110%);
+      }
+      100% {
+        transform: translateX(260%);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      #splash .loading-bar {
+        width: 36%;
+        animation: none;
+        transform: translateX(90%);
+      }
+    }
+  </style>
+  <script id="splash-screen-script">
+    function removeSplashFromWeb() {
+      document.getElementById("splash")?.remove();
+      document.getElementById("splash-branding")?.remove();
+      document.body.style.background = "transparent";
+    }
+  </script>
+</head>
+<body>
+  <div id="splash" role="status" aria-label="Loading Harvest Tile">
+    <div class="splash-card" aria-hidden="true">
+      <img src="icons/Icon-512.png" alt="" draggable="false">
+    </div>
+    <div class="loading-track" aria-hidden="true">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+  
+  <!-- Script necessário para flutter_soloud funcionar na web -->
+  <!-- IMPORTANTE: Deve ser carregado ANTES do flutter_bootstrap.js -->
+  <!-- init_soloud.js detecta automaticamente se a página é cross-origin isolated -->
+  <!-- (COOP/COEP) e usa o módulo WASM multi-thread com AudioWorklet; caso contrário -->
+  <!-- usa o módulo single-thread (ScriptProcessorNode). -->
+  <script src="assets/packages/flutter_soloud/web/init_soloud.js" defer=""></script>
+  
+  <!-- COI Service Worker: injeta COOP: same-origin + COEP: credentialless nas
+       responses, habilitando crossOriginIsolated (SharedArrayBuffer → AudioWorklet
+       multi-thread do flutter_soloud e build --wasm multi-threaded).
+       No localhost a página recarrega 1x após o SW registrar; em produção o
+       isolamento vale a partir do segundo carregamento.
+       Alternativa: headers na response (Cross-Origin-Embedder-Policy: credentialless)
+       ver doc https://docs.page/alnitak/flutter_soloud_docs/get_started/web_notes -->
+  <script src="coi-serviceworker.js"></script>
+  
+  <script src="flutter_bootstrap.js" async=""></script>
+
+
+</body></html>
