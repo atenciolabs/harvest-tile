@@ -1,0 +1,542 @@
+{
+  "worldId": 8,
+  "name": "Cavern",
+  "biome": "mountain",
+  "levels": [
+    {
+      "id": 1,
+      "seedCode": "HT-S_robo-7x8x3-M3-M-1795650201032000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 2,
+      "seedCode": "HT-S_diamante-7x8x3-M3-M-1799800000001000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 3,
+      "seedCode": "HT-S_coruja-6x8x3-M3-M-1800070000004000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 4,
+      "seedCode": "HT-S_moai-6x8x4-M3-H-1800070030207000-G2",
+      "isBoss": false,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 60
+        },
+        {
+          "type": "gold",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seedCode": "HT-S_coroa-7x11x3-M3-H-1800070034219000-G2",
+      "isBoss": true,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 80
+        },
+        {
+          "type": "gold",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seedCode": "HT-SP_pintinho-7x8x3-M3-E-1800070036223000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 7,
+      "seedCode": "HT-S_sino-7x8x3-M3-M-1800070051314000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 8,
+      "seedCode": "HT-S_cogumelo-7x8x3-M3-M-1800070048309000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 9,
+      "seedCode": "HT-S_sino-7x8x4-M3-H-1799820000001000-G2",
+      "isBoss": false,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 60
+        },
+        {
+          "type": "gold",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seedCode": "HT-S_trofeu-7x8x4-M3-H-1800070052315000-G2",
+      "isBoss": true,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 80
+        },
+        {
+          "type": "gold",
+          "amount": 80
+        },
+        {
+          "type": "gold",
+          "amount": 105
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seedCode": "HT-SP_cachorro-7x8x5-M3-E-1800070056329000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 12,
+      "seedCode": "HT-S_uva-7x8x4-M3-M-1800070057345000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 13,
+      "seedCode": "HT-S_laco-7x8x3-M3-M-1800070000018000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 14,
+      "seedCode": "HT-S_uva-6x8x4-M3-H-1800070060354000-G2",
+      "isBoss": false,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 60
+        },
+        {
+          "type": "gold",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seedCode": "HT-S_ampulheta-8x9x5-M3-H-1795650215001000-G2",
+      "isBoss": true,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 80
+        },
+        {
+          "type": "gold",
+          "amount": 80
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seedCode": "HT-SP_gato-7x8x3-M3-E-1795650216013000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 17,
+      "seedCode": "HT-S_diamante-7x8x4-M3-M-1795650217016000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 18,
+      "seedCode": "HT-S_pinheiro-7x9x4-M3-M-1800070000066000-G2",
+      "isBoss": false,
+      "chests": []
+    },
+    {
+      "id": 19,
+      "seedCode": "HT-S_moai-6x8x5-M3-H-1799800000036000-G2",
+      "isBoss": false,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 60
+        },
+        {
+          "type": "gold",
+          "amount": 60
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "seedCode": "HT-S_panda-7x8x5-M3-H-1800070065385000-G2",
+      "isBoss": true,
+      "chests": [
+        {
+          "type": "gold",
+          "amount": 110
+        },
+        {
+          "type": "gold",
+          "amount": 110
+        },
+        {
+          "type": "gold",
+          "amount": 160
+        }
+      ]
+    }
+  ],
+  "_review": {
+    "source": "assets/live-config/worlds/world_008.json",
+    "generatedBy": "dev_world_editor",
+    "levels": [
+      {
+        "id": 1,
+        "role": "flow",
+        "spec": "S:robo:7x8x3:M:normal",
+        "band": "normal",
+        "seedCode": "HT-S_robo-7x8x3-M3-M-1795650201032000-G2",
+        "casual": 0.28,
+        "expert": 0.85,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.06666666666666667,
+        "search": 2.357142857142857,
+        "searchCapped": false,
+        "grade": "flow",
+        "status": "kept"
+      },
+      {
+        "id": 2,
+        "role": "flow",
+        "spec": "S:diamante:7x8x3:M:normal",
+        "band": "hard",
+        "seedCode": "HT-S_diamante-7x8x3-M3-M-1799800000001000-G2",
+        "casual": 0.24,
+        "expert": 0.2,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.1,
+        "search": 3.074074074074074,
+        "searchCapped": false,
+        "grade": "tight",
+        "status": "kept"
+      },
+      {
+        "id": 3,
+        "role": "flow",
+        "spec": "S:coruja:6x8x3:M:normal",
+        "band": "normal",
+        "seedCode": "HT-S_coruja-6x8x3-M3-M-1800070000004000-G2",
+        "casual": 0.63,
+        "expert": 0.825,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.4,
+        "search": 2.9047619047619047,
+        "searchCapped": false,
+        "grade": "flow",
+        "status": "kept"
+      },
+      {
+        "id": 4,
+        "role": "preBoss",
+        "spec": "S:moai:6x8x4:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_moai-6x8x4-M3-H-1800070030207000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.0,
+        "strong": 0.875,
+        "peeling": 0.0,
+        "search": 7.520833333333333,
+        "searchCapped": false,
+        "grade": "boss",
+        "status": "swapped",
+        "previousSeed": "HT-S_moai-6x8x4-M3-H-1800070029206000-G2"
+      },
+      {
+        "id": 5,
+        "role": "boss",
+        "spec": "S:coroa:7x11x3:H:insane",
+        "band": "normal",
+        "seedCode": "HT-S_coroa-7x11x3-M3-H-1800070034219000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.0,
+        "strong": null,
+        "peeling": 0.0,
+        "search": 17.92982456140351,
+        "searchCapped": false,
+        "grade": "boss",
+        "status": "swapped",
+        "previousSeed": "HT-S_coroa-7x8x3-M3-H-1800070032210000-G2"
+      },
+      {
+        "id": 6,
+        "role": "relief",
+        "spec": "SP:pintinho:7x8x3:E:easy",
+        "band": "easy",
+        "seedCode": "HT-SP_pintinho-7x8x3-M3-E-1800070036223000-G2",
+        "casual": 0.92,
+        "expert": 1.0,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.9,
+        "search": 1.6111111111111112,
+        "searchCapped": false,
+        "grade": "relief",
+        "status": "swapped",
+        "previousSeed": "HT-SP_pintinho-7x8x3-M3-E-1795650206004000-G2"
+      },
+      {
+        "id": 7,
+        "role": "flow",
+        "spec": "S:sino:7x8x3:M:hard",
+        "band": "hard",
+        "seedCode": "HT-S_sino-7x8x3-M3-M-1800070051314000-G2",
+        "casual": 0.15,
+        "expert": 0.2,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.23333333333333334,
+        "search": 1.9111111111111112,
+        "searchCapped": false,
+        "grade": "tight",
+        "status": "swapped",
+        "previousSeed": "HT-S_sino-7x8x3-M3-M-1800070049310000-G2"
+      },
+      {
+        "id": 8,
+        "role": "flow",
+        "spec": "S:cogumelo:7x8x3:M:insane",
+        "band": "insane",
+        "seedCode": "HT-S_cogumelo-7x8x3-M3-M-1800070048309000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.5,
+        "strong": null,
+        "peeling": 0.0,
+        "search": 20.01388888888889,
+        "searchCapped": true,
+        "grade": "tight",
+        "status": "swapped",
+        "previousSeed": "HT-S_cogumelo-7x8x3-M3-M-1800070047308000-G2"
+      },
+      {
+        "id": 9,
+        "role": "preBoss",
+        "spec": "S:sino:7x8x4:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_sino-7x8x4-M3-H-1799820000001000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.3,
+        "strong": 1.0,
+        "peeling": 0.0,
+        "search": 1.7037037037037037,
+        "searchCapped": false,
+        "grade": "boss",
+        "status": "kept"
+      },
+      {
+        "id": 10,
+        "role": "boss",
+        "spec": "S:trofeu:7x8x4:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_trofeu-7x8x4-M3-H-1800070052315000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.0,
+        "strong": null,
+        "peeling": 0.0,
+        "search": 20.012345679012345,
+        "searchCapped": true,
+        "grade": "boss",
+        "status": "suggested"
+      },
+      {
+        "id": 11,
+        "role": "relief",
+        "spec": "SP:cachorro:7x8x5:E:normal",
+        "band": "normal",
+        "seedCode": "HT-SP_cachorro-7x8x5-M3-E-1800070056329000-G2",
+        "casual": 0.53,
+        "expert": 0.625,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.26666666666666666,
+        "search": 4.87037037037037,
+        "searchCapped": false,
+        "grade": "flow",
+        "status": "swapped",
+        "previousSeed": "HT-SP_cachorro-7x8x5-M3-E-1800070056326000-G2"
+      },
+      {
+        "id": 12,
+        "role": "flow",
+        "spec": "S:uva:7x8x4:M:hard",
+        "band": "hard",
+        "seedCode": "HT-S_uva-7x8x4-M3-M-1800070057345000-G2",
+        "casual": 0.19,
+        "expert": 0.225,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.0,
+        "search": 2.628205128205128,
+        "searchCapped": false,
+        "grade": "tight",
+        "status": "swapped"
+      },
+      {
+        "id": 13,
+        "role": "flow",
+        "spec": "S:laco:7x8x3:M:normal",
+        "band": "normal",
+        "seedCode": "HT-S_laco-7x8x3-M3-M-1800070000018000-G2",
+        "casual": 0.37,
+        "expert": 0.725,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.13333333333333333,
+        "search": 15.74074074074074,
+        "searchCapped": false,
+        "grade": "flow",
+        "status": "kept"
+      },
+      {
+        "id": 14,
+        "role": "preBoss",
+        "spec": "S:uva:6x8x4:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_uva-6x8x4-M3-H-1800070060354000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.6,
+        "strong": null,
+        "peeling": 0.0,
+        "search": 6.791666666666667,
+        "searchCapped": false,
+        "grade": "tight",
+        "status": "swapped",
+        "previousSeed": "HT-S_uva-7x8x4-M3-H-1800070058350000-G2"
+      },
+      {
+        "id": 15,
+        "role": "boss",
+        "spec": "S:ampulheta:8x9x5:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_ampulheta-8x9x5-M3-H-1795650215001000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.0,
+        "strong": null,
+        "peeling": 0.0,
+        "search": 5.533333333333333,
+        "searchCapped": false,
+        "grade": "boss",
+        "status": "kept"
+      },
+      {
+        "id": 16,
+        "role": "relief",
+        "spec": "SP:gato:6x8x3:E:normal",
+        "band": "normal",
+        "seedCode": "HT-SP_gato-7x8x3-M3-E-1795650216013000-G2",
+        "casual": 0.8,
+        "expert": 1.0,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 1.0,
+        "search": 4.859649122807017,
+        "searchCapped": false,
+        "grade": "relief",
+        "status": "swapped",
+        "previousSeed": "HT-SP_gato-6x8x3-M3-E-1800070064383000-G2"
+      },
+      {
+        "id": 17,
+        "role": "flow",
+        "spec": "S:diamante:7x8x4:M:normal",
+        "band": "hard",
+        "seedCode": "HT-S_diamante-7x8x4-M3-M-1795650217016000-G2",
+        "casual": 0.08,
+        "expert": 0.225,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.03333333333333333,
+        "search": 1.621212121212121,
+        "searchCapped": false,
+        "grade": "tight",
+        "status": "kept"
+      },
+      {
+        "id": 18,
+        "role": "flow",
+        "spec": "S:pinheiro:7x9x4:M:normal",
+        "band": "normal",
+        "seedCode": "HT-S_pinheiro-7x9x4-M3-M-1800070000066000-G2",
+        "casual": 0.4,
+        "expert": 0.8,
+        "smart": 1.0,
+        "strong": null,
+        "peeling": 0.1,
+        "search": 1.1228070175438596,
+        "searchCapped": false,
+        "grade": "flow",
+        "status": "kept"
+      },
+      {
+        "id": 19,
+        "role": "preBoss",
+        "spec": "S:moai:6x8x5:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_moai-6x8x5-M3-H-1799800000036000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.1,
+        "strong": 0.75,
+        "peeling": 0.0,
+        "search": 3.183333333333333,
+        "searchCapped": false,
+        "grade": "boss",
+        "status": "kept"
+      },
+      {
+        "id": 20,
+        "role": "finalBoss",
+        "spec": "S:panda:7x8x5:H:insane",
+        "band": "insane",
+        "seedCode": "HT-S_panda-7x8x5-M3-H-1800070065385000-G2",
+        "casual": 0.0,
+        "expert": 0.0,
+        "smart": 0.0,
+        "strong": 0.0,
+        "peeling": 0.0,
+        "search": 16.39855072463768,
+        "searchCapped": false,
+        "grade": "chief",
+        "status": "swapped",
+        "previousSeed": "HT-S_panda-7x8x5-M3-H-1800070066387000-G2"
+      }
+    ]
+  }
+}
